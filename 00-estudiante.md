@@ -1,6 +1,6 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
-- **Fecha:**
+- **Apellido y nombre: diaz perera kevin david 
+- **Tecnicatura: Comercio Exterior 
+- **Cohorte / turno: noche
+- **Fecha: 19.12.26
